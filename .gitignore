@@ -5,3 +5,6 @@ venv/
 .DS_Store
 .ipynb_checkpoints/
 .idea/
+log.txt
+*.docx
+*.pdf
